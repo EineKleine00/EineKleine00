@@ -51,9 +51,9 @@ I use modern tools to build reliable software.
 ### 📈 GitHub Analytics / 活動データ
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=EineKleine00&show_icons=true&theme=transparent&hide_border=true&count_private=true&title_color=2563eb&text_color=334155&icon_color=2563eb" />
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EineKleine00&layout=compact&theme=transparent&hide_border=true&title_color=2563eb&text_color=334155" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=EineKleine00&theme=buefy&hide_border=true" alt="GitHub Streak" />
+  
+  <br><br>
 </div>
 
 <br>
