@@ -33,7 +33,7 @@ I am a final-year student specializing in **Backend Architecture**. I focus on b
 I use modern tools to build reliable software.
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=laravel,php,mysql,vue,tailwind,git,docker,linux,vscode&perline=9&theme=light" />
+  <img src="https://skillicons.dev/icons?i=laravel,php,mysql,tailwind,git,vscode&perline=9&theme=light" />
 </div>
 
 ---
